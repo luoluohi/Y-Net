@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.npy
+*.npz.tmp
+runs/
+state/
+*.next
+*.pending
